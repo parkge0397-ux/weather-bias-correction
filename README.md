@@ -70,7 +70,7 @@ CatBoost는 노트북 내 설치 코드를 통해 설치되므로 별도로 설�
 
 또는 다음 방법으로 실행할 수 있습니다.
 
-1. Google Colab(https://colab.research.google.com/)에 접속합니다.
+1. Google Colab(https://colab.research.google.com/) 에 접속합니다.
 2. Google 계정으로 로그인합니다.
 3. 상단 메뉴에서 `파일 → 노트 열기`를 선택합니다.
 4. `GitHub` 탭을 선택합니다.
